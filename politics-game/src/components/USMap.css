@@ -1,0 +1,48 @@
+.us-map-container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.us-map-container h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-family: 'Georgia', serif;
+  font-size: 1.8rem;
+}
+
+.us-map-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.us-map-svg .state {
+  fill: #d5e8d4;
+  stroke: #ffffff;
+  stroke-width: 1.5;
+  cursor: pointer;
+  transition: fill 0.2s ease;
+}
+
+.us-map-svg .state:hover {
+  fill: #4a90d9;
+}
+
+.us-map-svg .state.selected {
+  fill: #2c5f9e;
+}
+
+.state-tooltip {
+  position: fixed;
+  background: #2c3e50;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  pointer-events: none;
+  z-index: 1000;
+  white-space: nowrap;
+}
